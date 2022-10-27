@@ -11,7 +11,7 @@ We have a lot of mailing list for internal communication. Here are the ones for 
 
 ## KTH Slack
 
-You have access to KTH Slack. There are many channels there, but the most helpful ones you can start with are `#eecs-general`, `#eecs-info-from-head-of-school`, and `#eecs-service-support`. If you're doing a Ph.D. or are planning on giving a third-cycle course, you should join `#eecs-doctoral-education` too.
+You have access to KTH Slack. There are many channels there, but the most helpful ones you can start with are `#eecs-general` and `#eecs-info-from-head-of-school`, as well as `#eecs-service-support`. If you're doing a Ph.D. or are planning on giving a third-cycle course, you should join `#eecs-doctoral-education` too.
 
 * [Link to KTH Intranet](https://kth-se.slack.com/)
 * [Link to KTH Slack](https://kth-se.slack.com/)
