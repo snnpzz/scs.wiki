@@ -15,7 +15,7 @@ On Thursdays, you will get an issue of the school's newsletter, _i.e._, pEECS, i
 
 ## KTH Slack
 
-You have access to KTH Slack. There are many channels there, but the most helpful ones you can start with are `#eecs-general` and `#eecs-info-from-head-of-school`, as well as `#eecs-service-support`. If you're doing a Ph.D. or are planning on giving a third-cycle course, you should join `#eecs-doctoral-education` too.
+Whether or not you are employed by KTH, you have access to KTH Slack. There are many channels there, but the most helpful ones you can start with are `#eecs-general` and `#eecs-info-from-head-of-school`, as well as `#eecs-service-support`. If you're doing a Ph.D. or are planning on giving a third-cycle course, you should join `#eecs-doctoral-education` too.
 
 * [Link to KTH Intranet](https://kth-se.slack.com/)
 * [Link to KTH Slack](https://kth-se.slack.com/)
