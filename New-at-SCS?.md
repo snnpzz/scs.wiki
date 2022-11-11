@@ -29,3 +29,9 @@ European Health Insurance Card (EHIC)
 
 * [ST](https://st.org/english)
 * [SULF](https://sulf.se/en/)
+
+## Student Union
+
+Tekniska Högskolans Studentkår (THS) is the union that monitors and contributes to the development of the education and the conditions for study at KTH. If you're a student at KTH, becoming a member of THS (which costs 365 kr per year) gives you several advantages, among which is the possibility of signing up for SSSB housing queue!
+
+[Link](https://ths.kth.se/)
