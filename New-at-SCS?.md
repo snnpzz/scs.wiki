@@ -14,7 +14,7 @@ Sign up for their mailing lists to receive information about activities, events,
 
 [Link to KTH](https://www.kth.se/en/om/work-at-kth/relocation/welcome-to-kth-relocation-1.517039)
 
-# Miscellaneous
+# Good to Know
 ## A-kassa
 
 * [Akademikernas a-kassa](https://www.akademikernasakassa.se/en)
