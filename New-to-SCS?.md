@@ -4,7 +4,9 @@
 ## KTH
 
 # Miscellaneous
-## A-Kassa
+## A-kassa
+
+* [Akademikernas a-kassa](https://www.akademikernasakassa.se/en)
 
 ## Försäkringskassan
 
