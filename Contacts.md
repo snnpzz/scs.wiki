@@ -1,11 +1,15 @@
 # E-Mail
 
-We have a lot of mailing list for internal communication. Here are the ones for our division:
+At EECS, there are many mailing lists, which are used for internal communication. Here are the ones for our division:
 * [`scs-all@eecs.kth.se`](mailto:scs-all@eecs.kth.se)
 * [`scs-teachers@eecs.kth.se`](mailto:scs-teachers@eecs.kth.se)
 * [`scs-doctoral-students@eecs.kth.se`](mailto:scs-doctoral-students@eecs.kth.se)
 
 * [Link to KTH Intranet](https://intra.kth.se/en/eecs/kontakt-grupper/funktionsadresser/e-postlistor/avdelningarnas-e-postlistor-1.817018)
+
+## pEECS
+
+On Thursdays, you will get an issue of the school's newsletter, _i.e._, pEECS, in your mailbox. It usually contains news about the school and useful information about courses, events, and seminars.
 
 # Slack
 
