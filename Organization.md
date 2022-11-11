@@ -22,4 +22,17 @@ CS has five divisions:
 * Division of Software and Computer Systems (SCS); and
 * Division of Theoretical Computer Science (TCS).
 
+# SCS
+
 **Obs!** SCS is in the Department of Computer Science (CS), but its Ph.D. students are admitted to the doctoral program in Information and Communication Technology (ICT).
+
+# Doctoral Programs
+
+At EECS, there are four doctoral programs:
+* CS
+* E2DOC
+* ICT
+* (MC).
+
+## ICT
+
