@@ -9,7 +9,11 @@ At KTH, there are five schools:
 
 # EECS
 
-EECS has four departments: CS, EE, HCT, and IS.
+EECS has four departments:
+* Department of Computer Science (CS);
+* Department of Electrical Engineering (EE);
+* Department of Human Centered Technology (HCT); and
+* Department of Intelligent Systems (IS).
 
 [Sonja Berlijn](https://www.kth.se/profile/berlijn?l=en) is the head of school and [Ann Lantz](https://www.kth.se/profile/alz?l=en) and [Lars Nordström](https://www.kth.se/profile/larsno?l=en) are the deputies.
 
@@ -22,17 +26,11 @@ CS has five divisions:
 * Division of Software and Computer Systems (SCS); and
 * Division of Theoretical Computer Science (TCS).
 
+[Karl Meinke](https://www.kth.se/profile/karlm?l=en) is the Head of the Department of Computer Science and [Tino Weinkauf](https://www.kth.se/profile/weinkauf?l=en) is the Deputy Head of Department.
+
 # SCS
 
+The Head of our Division is [Thomas Sjöland](https://www.kth.se/profile/sjoland?l=en) and the Deputy is [Mihhail Matskin](https://www.kth.se/profile/misha?l=en).
+
 **Obs!** SCS is in the Department of Computer Science (CS), but its Ph.D. students are admitted to the doctoral program in Information and Communication Technology (ICT).
-
-# Doctoral Programs
-
-At EECS, there are four doctoral programs:
-* CS
-* E2DOC
-* ICT
-* (MC).
-
-## ICT
 
