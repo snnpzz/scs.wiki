@@ -28,6 +28,8 @@ CS has five divisions:
 
 [Karl Meinke](https://www.kth.se/profile/karlm?l=en) is the Head of the Department of Computer Science and [Tino Weinkauf](https://www.kth.se/profile/weinkauf?l=en) is the Deputy Head of Department.
 
+More information on departments and divisions can be found [here](https://intra.kth.se/en/eecs/kontakt-grupper/ledning/institutions-och-avdelningsledning-1.794159).
+
 # SCS
 
 The Head of our Division is [Thomas Sjöland](https://www.kth.se/profile/sjoland?l=en) and the Deputy is [Mihhail Matskin](https://www.kth.se/profile/misha?l=en).
