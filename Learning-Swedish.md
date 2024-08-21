@@ -4,6 +4,8 @@ On behalf of KTH, ITM offers courses in Swedish for employees, which are paid fo
 
 [Link to KTH Intranet](https://intra.kth.se/en/anstallning/karriar/karriar-och-kompetensutveckling-utbud/kategori/sprak-och-interkultu/svenska-for-anstallda/svenska-for-anstallda-pa-kth-1.822353)
 
+If you are asked for an invoice reference when applying, you can specify the one of your manager/supervisor even though the division covers the cost.
+
 ## Språkcafé
 
 If you already speak a little Swedish, you can join the språkcafé (and get a free lunch). It is both on Campus ([A2+](https://www.kth.se/social/group/sprakcafe-for-anst-2/) and [B1+](https://www.kth.se/social/group/sprakcafe-for-anstal/)) and in [Kista](https://www.kth.se/social/group/sprakcafe-svenska-ki/).
