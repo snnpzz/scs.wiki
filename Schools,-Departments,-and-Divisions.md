@@ -7,6 +7,8 @@ At KTH, there are five schools:
 * School of Industrial Engineering and Management (ITM); and
 * School of Engineering Sciences (SCI).
 
+EECS was created by merging the School of Computer Science and Communication, the School of Electrical Engineering, and the School of Information and Communication Technology.
+
 # EECS
 
 EECS has four departments:
@@ -15,7 +17,8 @@ EECS has four departments:
 * Department of Human Centered Technology (HCT); and
 * Department of Intelligent Systems (IS).
 
-[Sonja Berlijn](https://www.kth.se/profile/berlijn?l=en) is the head of school and [Ann Lantz](https://www.kth.se/profile/alz?l=en) and [Lars Nordström](https://www.kth.se/profile/larsno?l=en) are the deputies.
+* Head of School: [Ann Lantz](https://www.kth.se/profile/alz?l=en)
+* Deputies: [Markus Hidell](https://www.kth.se/profile/mahidell?l=en), [Henrik Artman](https://www.kth.se/profile/artman?l=en), [Lina Bertling Tjernberg](https://www.kth.se/profile/linab?l=en), and [Joakim Lilliesköld](https://www.kth.se/profile/joakiml?l=en)
 
 # CS
 
@@ -26,13 +29,15 @@ CS has five divisions:
 * Division of Software and Computer Systems (SCS); and
 * Division of Theoretical Computer Science (TCS).
 
-[Karl Meinke](https://www.kth.se/profile/karlm?l=en) is the Head of the Department of Computer Science and [Tino Weinkauf](https://www.kth.se/profile/weinkauf?l=en) is the Deputy Head of Department.
+* Head of the Department: [Karl Meinke](https://www.kth.se/profile/karlm?l=en)
+* Deputy Head of Department: [Tino Weinkauf](https://www.kth.se/profile/weinkauf?l=en)
 
 More information on departments and divisions can be found [here](https://intra.kth.se/en/eecs/kontakt-grupper/ledning/institutions-och-avdelningsledning-1.794159).
 
 # SCS
 
-The Head of our Division is [Thomas Sjöland](https://www.kth.se/profile/sjoland?l=en) and the Deputy is [Mihhail Matskin](https://www.kth.se/profile/misha?l=en).
+* Head of Division: [David Broman](https://www.kth.se/profile/dbro?l=en)
+* Deputy Head of Division: [Sarunas Girdzijauskas](https://www.kth.se/profile/sarunasg?l=en)
 
 **Obs!** SCS is in the Department of Computer Science (CS), but its Ph.D. students are admitted to the doctoral program in Information and Communication Technology (ICT).
 
