@@ -4,7 +4,8 @@ On behalf of KTH, ITM offers courses in Swedish for employees, which are paid fo
 
 [Link to KTH Intranet](https://intra.kth.se/en/anstallning/karriar/karriar-och-kompetensutveckling-utbud/kategori/sprak-och-interkultu/svenska-for-anstallda/svenska-for-anstallda-pa-kth-1.822353)
 
-If you are asked for an invoice reference when applying, you can specify the one of your manager/supervisor even though the division covers the cost.
+If you are asked for an invoice reference when applying, you can specify the one of your manager/supervisor even though the division covers the cost. 
+**Example:** the invoice reference of an employee of EECS whose mail is username@kth.se will be USERNAME KTHEECS.
 
 ## Språkcafé
 
